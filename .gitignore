@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+*.log
+*.tmp
+
+# Local gameplay saves generated while running the simulation.
+公司模拟/
+
+# Local environment files.
+.env
+.env.*

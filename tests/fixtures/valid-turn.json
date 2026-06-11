@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "turn": {
+    "number": 1,
+    "year": 2018,
+    "month": 1,
+    "unit": "month"
+  },
+  "beginning_state": {
+    "cash": 1000000,
+    "valuation": 5000000,
+    "action_points_available": 3,
+    "capacity_available": {
+      "research": 6,
+      "design": 4,
+      "marketing": 3
+    }
+  },
+  "player_actions": [
+    {
+      "name": "承接企业数据看板项目",
+      "action_point_cost": 1
+    },
+    {
+      "name": "启动 CRM 插件产品化",
+      "action_point_cost": 2
+    }
+  ],
+  "random_event": {
+    "name": "投资人主动约谈",
+    "trigger_condition": "增长叙事清晰且 SaaS 资本环境正常",
+    "applicable_era": "2016-2022",
+    "applicable_industry": "互联网/SaaS",
+    "direct_impact": "获得 25 万元种子投资",
+    "long_term_impact": "创始人股权被稀释，估值上调",
+    "responses": [
+      "接受投资",
+      "降低融资额",
+      "暂不融资"
+    ],
+    "files_to_update": [
+      "财务台账.md",
+      "股权结构.md",
+      "state.json"
+    ]
+  },
+  "capacity_allocation": {
+    "available": {
+      "research": 6,
+      "design": 4,
+      "marketing": 3
+    },
+    "used": {
+      "research": 4,
+      "design": 2,
+      "marketing": 2
+    },
+    "items": [
+      {
+        "target": "企业数据看板",
+        "research": 2,
+        "design": 1,
+        "marketing": 1
+      },
+      {
+        "target": "CRM 插件产品化",
+        "research": 2,
+        "design": 1,
+        "marketing": 1
+      }
+    ]
+  },
+  "financial_changes": {
+    "revenue": 100000,
+    "operating_expenses": 80000,
+    "taxes": 0,
+    "interest": 0,
+    "financing_inflow": 250000,
+    "loan_inflow": 0,
+    "debt_repayment": 0,
+    "capital_expenditure": 50000,
+    "other_cash_inflow": 0,
+    "other_cash_outflow": 0
+  },
+  "equity_changes": {
+    "financing_round": {
+      "pre_money_valuation": 5000000,
+      "investment_amount": 250000,
+      "new_investor_share": 0.047619047619047616
+    },
+    "other_changes": []
+  },
+  "project_changes": [
+    {
+      "name": "企业数据看板",
+      "type": "订单",
+      "before_progress_percent": 20,
+      "after_progress_percent": 50,
+      "risk": "低"
+    }
+  ],
+  "valuation_change_basis": [
+    "种子轮融资定价",
+    "SaaS 产品化路线启动",
+    "当前时代资本环境仍接受增长叙事"
+  ],
+  "ending_state": {
+    "cash": 1220000,
+    "valuation": 7250000,
+    "action_points_remaining": 0,
+    "capacity_remaining": {
+      "research": 2,
+      "design": 2,
+      "marketing": 1
+    }
+  },
+  "files_updated": [
+    "财务台账.md",
+    "股权结构.md",
+    "项目产品.md",
+    "state.json",
+    "回合日志.md"
+  ]
+}

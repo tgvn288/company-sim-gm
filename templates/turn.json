@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "turn": {
+    "number": 1,
+    "year": 0,
+    "month": 0,
+    "unit": "month"
+  },
+  "beginning_state": {
+    "cash": 0,
+    "valuation": 0,
+    "action_points_available": 3,
+    "capacity_available": {
+      "research": 0,
+      "design": 0,
+      "marketing": 0
+    }
+  },
+  "player_actions": [],
+  "random_event": {
+    "name": "",
+    "trigger_condition": "",
+    "applicable_era": "",
+    "applicable_industry": "",
+    "direct_impact": "",
+    "long_term_impact": "",
+    "responses": [],
+    "files_to_update": []
+  },
+  "capacity_allocation": {
+    "available": {
+      "research": 0,
+      "design": 0,
+      "marketing": 0
+    },
+    "used": {
+      "research": 0,
+      "design": 0,
+      "marketing": 0
+    },
+    "items": []
+  },
+  "financial_changes": {
+    "revenue": 0,
+    "operating_expenses": 0,
+    "taxes": 0,
+    "interest": 0,
+    "financing_inflow": 0,
+    "loan_inflow": 0,
+    "debt_repayment": 0,
+    "capital_expenditure": 0,
+    "other_cash_inflow": 0,
+    "other_cash_outflow": 0
+  },
+  "equity_changes": {
+    "financing_round": null,
+    "other_changes": []
+  },
+  "project_changes": [],
+  "valuation_change_basis": [],
+  "ending_state": {
+    "cash": 0,
+    "valuation": 0,
+    "action_points_remaining": 3,
+    "capacity_remaining": {
+      "research": 0,
+      "design": 0,
+      "marketing": 0
+    }
+  },
+  "files_updated": []
+}

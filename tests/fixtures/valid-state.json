@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "name": "星火云",
+    "industry": "互联网/SaaS",
+    "ceo_trait": "技术领袖",
+    "turn_unit": "month",
+    "victory_goal": "技术先驱",
+    "difficulty": "标准经营"
+  },
+  "current_time": {
+    "turn_number": 1,
+    "year": 2018,
+    "month": 1,
+    "era": "AI觉醒时代"
+  },
+  "financials": {
+    "cash": 1000000,
+    "monthly_revenue": 100000,
+    "monthly_fixed_cost": 80000,
+    "monthly_net_profit": 20000,
+    "liabilities": 0,
+    "reputation": 55,
+    "valuation": 5000000,
+    "pe_multiple": 25,
+    "market_share": 0.001,
+    "industry_influence": 1
+  },
+  "equity": {
+    "holders": [
+      {
+        "name": "创始人",
+        "share": 1.0,
+        "voting_rights": 1.0,
+        "dividend_rights": 1.0,
+        "class": "普通股",
+        "note": "初始持股"
+      }
+    ],
+    "special_voting_rights_note": "",
+    "preferred_dividend_note": "",
+    "virtual_equity_note": ""
+  },
+  "resources": {
+    "action_points": {
+      "ceo_available": 3,
+      "ceo_used": 0
+    },
+    "capacity": {
+      "research_available": 6,
+      "research_used": 0,
+      "design_available": 4,
+      "design_used": 0,
+      "marketing_available": 3,
+      "marketing_used": 0
+    }
+  },
+  "team": [
+    {
+      "name": "创始人",
+      "role": "CEO",
+      "ability": 82,
+      "loyalty": 100,
+      "monthly_salary": 0,
+      "trait": "技术领袖",
+      "capacity": {
+        "research": 2,
+        "design": 0,
+        "marketing": 0
+      },
+      "status": "active"
+    },
+    {
+      "name": "工程师A",
+      "role": "研发岗",
+      "ability": 72,
+      "loyalty": 70,
+      "monthly_salary": 30000,
+      "trait": "后端架构",
+      "capacity": {
+        "research": 4,
+        "design": 0,
+        "marketing": 0
+      },
+      "status": "active"
+    }
+  ],
+  "projects": [
+    {
+      "name": "企业数据看板",
+      "type": "订单",
+      "progress_percent": 20,
+      "risk": "低"
+    }
+  ],
+  "market": {
+    "industry_cycle": "上行",
+    "capital_environment": "正常",
+    "regulation_environment": "正常",
+    "consumer_maturity": "企业客户开始接受云服务",
+    "globalization": "中",
+    "technology_maturity": "云计算成熟",
+    "macro_environment": "稳定"
+  },
+  "competitors": [
+    {
+      "name": "北辰软件",
+      "strategy": "传统客户渠道",
+      "threat_level": "中"
+    }
+  ],
+  "risks": [
+    {
+      "category": "现金流",
+      "level": "low",
+      "signal": "现金可支撑超过 12 个月",
+      "potential_impact": "",
+      "mitigation": ""
+    }
+  ],
+  "notes": []
+}
